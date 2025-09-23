@@ -1,0 +1,22 @@
+@import "tailwindcss";
+/* needed for 3D effect */
+.perspective {
+  perspective: 1000px; /* distance of 3D view */
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* flipped state */
+.card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
